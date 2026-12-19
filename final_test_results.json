@@ -1,0 +1,27 @@
+{
+  "selected_model": "pool1x1_improved",
+  "selected_epoch": 6,
+  "selection_based_on": "validation macro pixel error",
+  "split_seed": 123,
+  "split_counts": {
+    "train": 700,
+    "validation": 150,
+    "test": 150
+  },
+  "test_metrics": {
+    "rgb": {
+      "mean_error_px": 24.44421846707662,
+      "nme": 0.24270159075657527
+    },
+    "cold": {
+      "mean_error_px": 23.361720965703327,
+      "nme": 0.23182590819895268
+    },
+    "warm": {
+      "mean_error_px": 23.322005268732706,
+      "nme": 0.23140205755829812
+    }
+  },
+  "test_macro_error_px": 23.70931490050422,
+  "test_macro_nme": 0.23530985217127534
+}
